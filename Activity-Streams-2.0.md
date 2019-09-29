@@ -509,4 +509,21 @@ GeoJSON Polygon Coordinates:
 }
 ```
 
+### Support for Compact URIs
+
+The JSON-LD syntax supports the use of "Compact URIs". For instance, the URI http://example.org/term can be represented as ex:term by assigning the ex: prefix the value of http://example.org/
+
+```
+{
+"@context": {
+"ex": "http://example.org/",
+"term": {
+  "@type": "id",
+  "@id": "ex:term"
+}
+},
+"term": "ex:Foo"
+}
+```
+
 
