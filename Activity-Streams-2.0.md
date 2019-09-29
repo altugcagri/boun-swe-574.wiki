@@ -551,4 +551,4 @@ A non-exhaustive list of example consumers includes:
 * A feed aggregator
 * A statistical analyzer
 
-REF: https://www.w3.org/TR/activitystreams-core/
+_REF_: https://www.w3.org/TR/activitystreams-core/
