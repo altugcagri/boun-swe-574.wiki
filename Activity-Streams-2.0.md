@@ -25,4 +25,11 @@ Activity Streams 2.0 documents must be serialized using the UTF-8 character enco
 
 JSON-LD uses the special @context property to define the processing context. The value of the @context property is defined by the [JSON-LD] specification. Implementations producing Activity Streams 2.0 documents should include a @context property with a value that includes a reference to the normative Activity Streams 2.0 JSON-LD @context definition using the URL " https://www.w3.org/ns/activitystreams". Implementations may use the alternative URL " http://www.w3.org/ns/activitystreams" instead. This can be done using a string, object, or array.
 
+## Context with a String
 
+`{`
+  `"@context": "https://www.w3.org/ns/activitystreams",`
+  `"summary": "A note",`
+  `"type": "Note",`
+  `"content": "My dog has fleas."`
+`}`
