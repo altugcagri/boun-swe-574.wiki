@@ -467,3 +467,46 @@ Several properties defined by the Vocabulary are defined as having natural langu
 
 Natural language values within an Activity Streams 2.0 document may contain bidirectional text. The default base direction of an Activity Streams 2.0 document is Left-to-Right. The base direction of individual natural language values may be modified.
 
+### Extensibility
+
+In Activity Streams 2.0, an "extension" is any property, activity, actor or object type not defined by the Activity Vocabulary. Consuming implementations that encounter unfamiliar extensions must not stop processing or signal an error and must continue processing the items as if those properties were not present. 
+
+GeoJSON Point Coordinates:
+
+```
+{
+  "type": "Point",
+  "coordinates": [36.74, -119.77]
+}
+```
+
+The Equivalent Place alternative:
+
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "name": "Fresno, California",
+  "type": "Place",
+  "latitude": 36.74,
+  "longitude": -119.77
+}
+```
+
+GeoJSON Polygon Coordinates:
+
+```
+{
+  "type": "Polygon",
+  "coordinates": [
+    [
+      [100.0, 0.0],
+      [101.0, 0.0],
+      [101.0, 1.0],
+      [100.0, 1.0],
+      [100.0, 0.0]
+    ]
+  ]
+}
+```
+
+
