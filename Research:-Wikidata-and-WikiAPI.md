@@ -36,11 +36,13 @@ Wikidata Toolkit can be downloaded from [this maven repository.](https://search.
 ## Usage
 The current release of Wikidata Toolkit is version 0.9.0. It can be used with Maven as shown below.
 
-`<dependency>
-	<groupId>org.wikidata.wdtk</groupId>
-	<artifactId>wdtk-dumpfiles</artifactId>
-	<version>0.9.0</version>
-</dependency>`
+```xml
+<dependency>
+    <groupId>org.wikidata.wdtk</groupId>
+    <artifactId>wdtk-dumpfiles</artifactId>
+    <version>0.9.0</version>
+</dependency>
+```
 
 This dependency requires Java 8 or above or a recent version of the Android SDK.
 
