@@ -204,6 +204,28 @@ The Activity Vocabulary specify the core object types and properties for Activit
 * CollectionPage
 * OrderedCollectionPage
 
+### Object
+
+The Object is the base of Activity Streams vocabulary.
+
+All instances of the object type shares common set of properties defined by the Activity Vocabulary such as attachment, attributedTo, audience, content, context, contentMap, name, etc...
+
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "http://example.org/foo",
+  "type": "Note",
+  "name": "My favourite stew recipe",
+  "attributedTo": {
+    "id": "http://joe.website.example/",
+    "type": "Person",
+    "name": "Joe Smith"
+  },
+  "published": "2014-08-21T12:34:56Z"
+}
+```
+
+
 
 
 
