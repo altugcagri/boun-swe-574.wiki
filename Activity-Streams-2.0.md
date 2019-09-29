@@ -404,3 +404,66 @@ Simple ordered collection:
 }
 ```
 
+### Collection Paging
+
+A Collection can contain a large number of items. Often, it becomes impractical for an implementation to serialize every item contained by a Collection using the items (or orderedItems) property alone. In such cases, the items within a Collection can be divided into distinct subsets or "pages". A page is identified using the CollectionPage type.
+
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Sally's recent activities",
+  "type": "Collection",
+  "id": "http://example.org/foo",
+  "totalItems": 10,
+  "first": {
+    "type": "CollectionPage",
+    "id": "http://example.org/foo?page=1",
+    "partOf": "http://example.org/foo",
+    "next": "http://example.org/foo?page=2",
+    "items": [
+      {
+        "type": "Create",
+        "actor": "http://www.test.example/sally",
+        "object": "http://example.org/foo"
+      }
+    ]
+  }
+}
+```
+
+### Natural Language Values
+
+Several properties defined by the Vocabulary are defined as having natural language values. 
+
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Object",
+  "nameMap": {
+    "en": "This is the title",
+    "fr": "C'est le titre",
+    "es": "Este es el título"
+  }
+}
+```
+
+### Default Language Context
+
+@language property may be used to specify default language for the @context.
+
+```
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "@language": "en"
+    }],
+  "type": "Object",
+  "name": "This is the title"
+}
+```
+
+### Bidirectional Text
+
+Natural language values within an Activity Streams 2.0 document may contain bidirectional text. The default base direction of an Activity Streams 2.0 document is Left-to-Right. The base direction of individual natural language values may be modified.
+
