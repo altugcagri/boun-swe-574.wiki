@@ -28,8 +28,13 @@ JSON-LD uses the special @context property to define the processing context. The
 ## Context with a String
 
 `{`
+
   `"@context": "https://www.w3.org/ns/activitystreams",`
+
   `"summary": "A note",`
+
   `"type": "Note",`
+
   `"content": "My dog has fleas."`
+
 `}`
