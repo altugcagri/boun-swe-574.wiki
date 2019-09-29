@@ -60,16 +60,17 @@ Related jars can be downloaded manually from Maven Central.
 ## Implementation
 The code block given below gets entities from the API and prints basic information about the entities to the console:
 
-`import java.util.Collections;
-  import java.util.List;
-  import org.wikidata.wdtk.datamodel.interfaces.PropertyIdValue;
-  import org.wikidata.wdtk.wikibaseapi.WbSearchEntitiesResult;
-  import org.wikidata.wdtk.wikibaseapi.WikibaseDataFetcher;
-  import org.wikidata.wdtk.wikibaseapi.apierrors.MediaWikiApiErrorException;
+```java
+import java.util.Collections;
+import java.util.List;
+import org.wikidata.wdtk.datamodel.interfaces.PropertyIdValue;
+import org.wikidata.wdtk.wikibaseapi.WbSearchEntitiesResult;
+import org.wikidata.wdtk.wikibaseapi.WikibaseDataFetcher;
+import org.wikidata.wdtk.wikibaseapi.apierrors.MediaWikiApiErrorException;
   
-  public class CustomExample {
+public class CustomExample {
   
-    public static void main(String[] args) throws MediaWikiApiErrorException {
+   public static void main(String[] args) throws MediaWikiApiErrorException {
   
       printDocumentation();
       final WikibaseDataFetcher wbdf = WikibaseDataFetcher.getWikidataDataFetcher();
@@ -92,64 +93,68 @@ The code block given below gets entities from the API and prints basic informati
         System.out.println("Label:  " + result.getLabel());
         System.out.println("Url:  " + result.getUrl());
       }
-    }
+   }
   
-    public static void printDocumentation() {
+   public static void printDocumentation() {
       System.out.println("********************************************************************");
       System.out.println("*** Wikidata Toolkit: CustomExample");
       System.out.println("*** ");
       System.out.println("*** This program fetches individual data using the wikidata.org API.");
       System.out.println("*** It does not download any dump files.");
       System.out.println("********************************************************************");
-    }
-  }`
+   }
+}
+```
 
 Here's the result from the code above:
 
-`               ********************************************************************
-		*** Wikidata Toolkit: CustomExample
-		*** 
-		*** This program fetches individual data using the wikidata.org API.
-		*** It does not download any dump files.
-		********************************************************************
-		******************************
-		Successfully retrieved data for: Q125928
-		Title:  Q125928
-		Label:  climate change
-		Url:  //www.wikidata.org/wiki/Q125928
-		******************************
-		Successfully retrieved data for: Q7942
-		Title:  Q7942
-		Label:  global warming
-		Url:  //www.wikidata.org/wiki/Q7942
-		******************************
-		Successfully retrieved data for: Q27701830
-		Title:  Q27701830
-		Label:  Climate Change
-		Url:  //www.wikidata.org/wiki/Q27701830
-		******************************
-		Successfully retrieved data for: Q58392920
-		Title:  Q58392920
-		Label:  Climate change
-		Url:  //www.wikidata.org/wiki/Q58392920
-		******************************
-		Successfully retrieved data for: Q57395548
-		Title:  Q57395548
-		Label:  Climate Change
-		Url:  //www.wikidata.org/wiki/Q57395548
-		******************************
-		Successfully retrieved data for: Q57126198
-		Title:  Q57126198
-		Label:  Climate change
-		Url:  //www.wikidata.org/wiki/Q57126198
-		******************************
-		Successfully retrieved data for: Q58222839
-		Title:  Q58222839
-		Label:  Climate Change
-		Url:  //www.wikidata.org/wiki/Q58222839`
+```
+********************************************************************
+*** Wikidata Toolkit: CustomExample
+*** 
+*** This program fetches individual data using the wikidata.org API.
+*** It does not download any dump files.
+********************************************************************
+******************************
+Successfully retrieved data for: Q125928
+Title:  Q125928
+Label:  climate change
+Url:  //www.wikidata.org/wiki/Q125928
+******************************
+Successfully retrieved data for: Q7942
+Title:  Q7942
+Label:  global warming
+Url:  //www.wikidata.org/wiki/Q7942
+******************************
+Successfully retrieved data for: Q27701830
+Title:  Q27701830
+Label:  Climate Change
+Url:  //www.wikidata.org/wiki/Q27701830
+******************************
+Successfully retrieved data for: Q58392920
+Title:  Q58392920
+Label:  Climate change
+Url:  //www.wikidata.org/wiki/Q58392920
+******************************
+Successfully retrieved data for: Q57395548
+Title:  Q57395548
+Label:  Climate Change
+Url:  //www.wikidata.org/wiki/Q57395548
+******************************
+Successfully retrieved data for: Q57126198
+Title:  Q57126198
+Label:  Climate change
+Url:  //www.wikidata.org/wiki/Q57126198
+******************************
+Successfully retrieved data for: Q58222839
+Title:  Q58222839
+Label:  Climate Change
+Url:  //www.wikidata.org/wiki/Q58222839
+```
 
 According to information above, we can make request to wikipedia api. [This API](https://en.wikipedia.org/api/rest_v1/#/) provides cacheable and straightforward access to Wikimedia content and data, in machine-readable formats. For example the request below can be created a simple java rest client:
 
-`curl -X POST --header 'Content-Type: multipart/form-data' --header 'Accept: text/html; charset=utf-8; profile="https://www.mediawiki.org/wiki/Specs/HTML/2.1.0"' -F  -F html=html -F csrf_token=1111 -F  -F  -F   'https://en.wikipedia.org/api/rest_v1/page/html/Climate_Change'`
-
+```
+curl -X POST --header 'Content-Type: multipart/form-data' --header 'Accept: text/html; charset=utf-8; profile="https://www.mediawiki.org/wiki/Specs/HTML/2.1.0"' -F  -F html=html -F csrf_token=1111 -F  -F  -F   'https://en.wikipedia.org/api/rest_v1/page/html/Climate_Change'
+```
 Which returns an HTML page. According to these informations a Wikidata client should be created under the project as a module or a library.
