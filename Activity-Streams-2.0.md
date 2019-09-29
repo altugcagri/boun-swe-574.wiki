@@ -225,7 +225,182 @@ All instances of the object type shares common set of properties defined by the 
 }
 ```
 
+### Link
 
+A Link is a reference to another resource.
 
+Reference for a single image:
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Application",
+  "id": "http://example.org/application/123",
+  "name": "Exampletron 3000",
+  "image": "http://example.org/application/123.png"
+}
+```
 
+Alternative way:
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Application",
+  "id": "http://example.org/application/123",
+  "name": "Exampletron 3000",
+  "image": {
+    "type": "Link",
+    "href": "http://example.org/application/123.png",
+    "mediaType": "image/png"
+  }
+}
+```
+
+With array of links:
+
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Application",
+  "id": "http://example.org/application/123",
+  "name": "Exampletron 3000",
+  "image": [
+    "http://example.org/application/abc.gif",
+    {
+      "type": "Link",
+      "href": "http://example.org/application/123.png",
+      "mediaType": "image/png"
+    }
+  ]
+}
+```
+
+Reference with link and thumbnail:
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Application",
+  "id": "http://example.org/application/123",
+  "name": "Exampletron 3000",
+  "image": [
+    "http://example.org/application/abc.gif",
+    {
+      "type": "Link",
+      "href": "http://example.org/application/123.png",
+      "mediaType": "image/png",
+      "rel": "thumbnail"
+    }
+  ]
+}
+```
+
+### Actor
+
+Actor objects are the sub type of Object which can carry out an activity.
+
+An Activity with a Person actor extended with VCard properties:
+
+```
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {"vcard": "http://www.w3.org/2006/vcard/ns#"}
+  ],
+  "summary": "Sally created a note",
+  "type": "Create",
+  "actor": {
+    "type": ["Person", "vcard:Individual"],
+    "id": "http://sally.example.org",
+    "name": "Sally Smith",
+    "vcard:given-name": "Sally",
+    "vcard:family-name": "Smith"
+  },
+  "object": {
+    "type": "Note",
+    "content": "This is a simple note"
+  }
+}
+```
+
+### Activity
+
+Activity objects are the sub type of Object that provide information about actions that have either already occurred, are in the process of occurring, or may occur in the future.
+
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Joe liked a note",
+  "type": "Like",
+  "id": "http://www.test.example/activity/1",
+  "actor": "http://example.org/profiles/joe",
+  "object": "http://example.com/notes/1",
+  "published": "2014-09-30T12:34:56Z"
+}
+```
+
+An Activity that is both a Like and a http://schema.org/LikeAction:
+
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Joe liked a note",
+  "type": ["Like", "http://schema.org/LikeAction"],
+  "id": "http://www.test.example/activity/1",
+  "actor": "http://example.org/profiles/joe",
+  "object": "http://example.com/notes/1",
+  "published": "2014-09-30T12:34:56Z"
+}
+```
+
+### IntransitiveActivity
+
+IntransitiveActivity objects are sub type of the Activity type that represent intransitive actions. IntransitiveActivity objects do not have an object property.
+
+### Collection
+
+Collection objects are a sub type of the base Object that serve as a container for other Objects or Links.
+
+Simple unordered collection:
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Object history",
+  "type": "Collection",
+  "totalItems": 2,
+  "items": [
+    {
+      "type": "Create",
+      "actor": "http://www.test.example/sally",
+      "object": "http://example.org/foo"
+    },
+    {
+      "type": "Like",
+      "actor": "http://www.test.example/joe",
+      "object": "http://example.org/foo"
+    }
+  ]
+}
+```
+
+Simple ordered collection:
+
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Object history",
+  "type": "OrderedCollection",
+  "totalItems": 2,
+  "orderedItems": [
+    {
+      "type": "Create",
+      "actor": "http://www.test.example/sally",
+      "object": "http://example.org/foo"
+    },
+    {
+      "type": "Like",
+      "actor": "http://www.test.example/joe",
+      "object": "http://example.org/foo"
+    }
+  ]
+}
+```
 
