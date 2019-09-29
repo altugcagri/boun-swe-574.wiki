@@ -1,4 +1,4 @@
-## The Explanation Web Annotation Data Model
+## The Explanation of Web Annotation Data Model
 
 An annotation is a web resource which provides association of meta-information to resources. Traditionally, it's a practice among readers to underline text, highlight sections or write comments in the margins. Readers may explain their opinions via such annotations. Since authors or publishers of content cannot censor people, they can express their thoughts freely.
 
