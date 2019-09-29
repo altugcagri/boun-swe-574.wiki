@@ -1,5 +1,11 @@
 # Introduction
 
+An Activity Stream can be defined as a list of recent activities performed by user on a single website. For example, Facebook's news stream is an activity stream. Other major websites have their similar implementation.
+
+With the development of social media, the activity stream has become a common way to present this type of aggregated information to users.
+
+Tools like the Stream API allow developers to easily build activity streams into their projects and platforms. These resources make it easy to update the user according to what other people are doing on various platforms, or what is happening elsewhere on the Web.
+
 An "Activity" is a semantic description of an action. Goal of Activity Stream 2.0 is to specify a JSON-based syntax which can express metadata about activities in a human friendly version but machine-processable.
 
 Activity Stream 2.0 is suitable as a social data syntax.
