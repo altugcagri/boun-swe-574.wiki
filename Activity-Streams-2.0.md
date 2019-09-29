@@ -526,4 +526,29 @@ The JSON-LD syntax supports the use of "Compact URIs". For instance, the URI htt
 }
 ```
 
+## Implementations
 
+Conforming implementations are software that publish, store, analyze, consume or otherwise process conforming documents. The two main kinds of implementations are publishers and consumers.
+
+### Publishers
+
+A non-exhaustive list of example publishers includes:
+
+* A social network
+* A personal web site
+* A document publishing system
+* A bridge from a non-conforming social network
+* A document converter from similar document types such as RSS or Atom
+
+### Consumers
+
+A non-exhaustive list of example consumers includes:
+
+* A social network
+* A search engine
+* A feed reader
+* A document validator
+* A feed aggregator
+* A statistical analyzer
+
+REF: https://www.w3.org/TR/activitystreams-core/
