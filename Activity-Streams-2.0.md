@@ -27,17 +27,17 @@ JSON-LD uses the special @context property to define the processing context. The
 
 ## Context with a string
 
-`
+```
 {
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "A note",
   "type": "Note",
   "content": "My dog has fleas."
 }
-`
+```
 ## Context with an object
 
-`
+```
 {
   "@context": {
      "@vocab": "https://www.w3.org/ns/activitystreams",
@@ -50,4 +50,4 @@ JSON-LD uses the special @context property to define the processing context. The
   "ext:nose": 0,
   "ext:smell": "terrible"
 }
-`
+```
