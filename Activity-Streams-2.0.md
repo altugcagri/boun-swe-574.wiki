@@ -184,4 +184,20 @@ JSON-LD uses the special @context property to define the processing context. The
 }
 ```
 
+# Model
+
+The Activity Vocabulary specify the core object types and properties for Activity Stream 2.0.
+
+* The core types are
+* Object
+* Link
+* Activity
+* IntransitiveActivity
+* Collection
+* OrderedCollection
+* CollectionPage
+* OrderedCollectionPage
+
+
+
 
