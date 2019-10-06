@@ -6,8 +6,6 @@ Anno4j claims to provide programmatic access to the W3C Web Annotation Data Mode
 
 Github link: https://github.com/anno4j/anno4j
 
-### Anno4j - Proof of Concept
-
 The project has been included in a demo project by placing its dependency in pom.xml. The latest version is 2.4. Maven dependency code is as follows;
 
 ```<dependency>```  
