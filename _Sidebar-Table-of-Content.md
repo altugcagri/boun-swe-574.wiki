@@ -7,6 +7,8 @@
 * ### [W3C Web Annotation Data Model](https://github.com/altugcagri/boun-swe-574/wiki/Research:-W3C-Web-Annotation-Data-Model-Research)
 * ### [Wikidata and WikiAPI](https://github.com/altugcagri/boun-swe-574/wiki/Research:-Wikidata-and-WikiAPI)
 * ### [Results of Open Source Web Annotation Projects Research](https://github.com/altugcagri/boun-swe-574/wiki/Results-of-Open-Source-Web-Annotation-Projects-Research)
+## Glossary & Requirements
+* ## [Glossary & Requirements](https://github.com/altugcagri/boun-swe-574/wiki/Glossary-&-Requirements)
 
 ## Weekly Report
 * ### [Template](https://github.com/altugcagri/boun-swe-574/wiki/Weekly-Report:-Template)
