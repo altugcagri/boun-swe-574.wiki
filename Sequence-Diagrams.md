@@ -11,3 +11,7 @@
 ## Delete Annotation
 
 ![Delete Annotation](https://user-images.githubusercontent.com/29032277/66714254-37116700-edbd-11e9-9e0b-23d4c92be181.png)
+
+# Activity Stream
+
+![Get Activities](https://user-images.githubusercontent.com/29032277/66714479-067efc80-edc0-11e9-8b63-8269ee063ffb.png)
