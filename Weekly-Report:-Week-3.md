@@ -8,6 +8,8 @@
 
 [Requirements Study](https://github.com/altugcagri/boun-swe-574/issues/21) is completed. Reviewed by all team members. Google docs is used to allow all team members to edit. Take 1 hour.
 
+[Search Activity](https://github.com/altugcagri/boun-swe-574/issues/20) is completed by Cihangir Ozmus and reviewed with team members. Take 3 hours.
+
 # Summarize team effort
 
 Team completed 4 major tasks in Week 3.
