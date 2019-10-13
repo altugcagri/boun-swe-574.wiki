@@ -10,9 +10,11 @@
 
 [Search for Activity Stream 2.0 implementation](https://github.com/altugcagri/boun-swe-574/issues/20) is completed by Cihangir Ozmus and reviewed with team members. Take 3 hours.
 
+[Search an open source web annotation project](https://github.com/altugcagri/boun-swe-574/issues/12) has been completed by Gülşah Coşkun. It was a 2 weeks task. It took 8 hours last week, and 3 hours this week.
+
 # Summarize team effort
 
-Team completed 4 major tasks in Week 3.
+Team completed 5 major tasks in Week 3.
 
 # Determine where you are in terms of your project development
 
