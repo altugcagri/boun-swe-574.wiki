@@ -22,5 +22,9 @@
 
 ![Get Notifications](https://user-images.githubusercontent.com/29032277/66714625-8194e280-edc1-11e9-8be7-e181014d9d9d.png)
 
+## Get Recommendations
+
+![Get Recommendations](https://user-images.githubusercontent.com/29032277/66714669-316a5000-edc2-11e9-9faf-4c526ba9cf27.png)
+
 
 
