@@ -1,6 +1,8 @@
 # Summarize the weekly effort
 
--- _Describe your weekly effort on project in details_
+[Migrate Backend Project](https://github.com/altugcagri/boun-swe-574/issues/24) is completed by Cagri Altug and Cihangir Ozmus. Compile issues are solved. Minor dependency updates are done. Takes 3 hours.
+
+
 
 # Summarize team effort
 
