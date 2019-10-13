@@ -18,3 +18,9 @@
 
 ![Get Activities](https://user-images.githubusercontent.com/29032277/66714479-067efc80-edc0-11e9-8b63-8269ee063ffb.png)
 
+## Get Notifications
+
+![Get Notifications](https://user-images.githubusercontent.com/29032277/66714625-8194e280-edc1-11e9-8be7-e181014d9d9d.png)
+
+
+
