@@ -12,3 +12,5 @@
 * ### [Template](https://github.com/altugcagri/boun-swe-574/wiki/Weekly-Report:-Template)
 * ### [Week 1](https://github.com/altugcagri/boun-swe-574/wiki/Weekly-Report:-Week-1)
 * ### [Week 2](https://github.com/altugcagri/boun-swe-574/wiki/Weekly-Report:-Week-2)
+* ### [Week 3] (https://github.com/altugcagri/boun-swe-574/wiki/Weekly-Report:-Week-3)
+
