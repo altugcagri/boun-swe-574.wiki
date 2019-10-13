@@ -9,6 +9,8 @@
 * ### [Results of Open Source Web Annotation Projects Research](https://github.com/altugcagri/boun-swe-574/wiki/Results-of-Open-Source-Web-Annotation-Projects-Research)
 ## Glossary & Requirements
 * ## [Glossary & Requirements](https://github.com/altugcagri/boun-swe-574/wiki/Glossary-&-Requirements)
+## Diagrams
+* ## [Sequence Diagrams](https://github.com/altugcagri/boun-swe-574/wiki/Sequence-Diagrams)
 
 ## Weekly Report
 * ### [Template](https://github.com/altugcagri/boun-swe-574/wiki/Weekly-Report:-Template)
