@@ -128,6 +128,7 @@
 2.3.24. Users should be able to see Recommendations based on the Labels and Users that they are following
 
 2.3.25. Users should be able to create an Annotation for an image on a page
+
 2.3.26. Users should be able to create an Annotation for a selected text on a page
 
 2.3.27. Users should be able to see all the Annotations created on a page in the platform
