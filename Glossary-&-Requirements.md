@@ -48,6 +48,10 @@
 
 1.8 System development shall be followed via Github
 
+1.9. All Annotations should be stored in a stand-alone Annotation-Server
+
+1.10. All Annotations should be retrieved from a stand-alone Annotation-Server
+
 ##  2. Functional Requirements
 
 ### 2.1. User Authentication Requirements
@@ -132,7 +136,3 @@
 2.3.26. Users should be able to create an Annotation for a selected text on a page
 
 2.3.27. Users should be able to see all the Annotations created on a page in the platform
-
-2.3.28. All Annotations should be stored in a stand-alone Annotation-Server
-
-2.3.29. All Annotations should be retrieved from a stand-alone Annotation-Server
