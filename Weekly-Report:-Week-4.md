@@ -2,6 +2,8 @@
 
 [Divide user requirements into sections](https://github.com/altugcagri/boun-swe-574/issues/25) is completed by Cihangir Ozmus. Duration 1 hour.
 
+[Show some sample annotation crud operations](https://github.com/altugcagri/boun-swe-574/issues/28) has been completed by Gulsah Coskun. Duration 3 hours.
+
 # Summarize team effort
 
 -- _Describe the team effort on project in details_
