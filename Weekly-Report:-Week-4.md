@@ -1,6 +1,7 @@
 Weekly Report: Template
 
 Summarize the weekly effort
+
 [Divide user requirements into sections](https://github.com/altugcagri/boun-swe-574/issues/25) is completed by Cihangir Ozmus. Duration 1 hour.
 
 
