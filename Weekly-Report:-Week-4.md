@@ -10,7 +10,7 @@
 
 [PoC for creating an annotation object for selected text](https://github.com/altugcagri/boun-swe-574/issues/32) has been completed by Serhat Uzuncavdar. Duration 6 hours.
 
-[Implement WikiData Search on Create New Topic](https://github.com/altugcagri/boun-swe-574/issues/31) has been completed by Serhat Uzuncavdar. Duration 6 hours.
+[Implement WikiData Search on Create New Topic](https://github.com/altugcagri/boun-swe-574/issues/31) has been completed by Serhat Uzuncavdar. Duration 1 hours.
 
 # Summarize team effort
 
