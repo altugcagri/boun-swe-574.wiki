@@ -2,15 +2,17 @@
  
 **Visitor:** A person who enters to site
 
-**User:** A user who has an account on the system
+**User:** Visitor who signed up and logged in
 
-**Topic:** A general category of a discussion created by a user for others to explore
+**Glossary:** List of Topics
 
-**Glossary:** Collection of distinctive explanations of Topics
+**Topic:** Consists of topic title, topic description, topic content and label(s)
 
-**Content:** A Specific category of a discussion created by a user under a Topic for others to explore
+**Topic Content:** Contains topic image(s) and topic text
 
-**Learning-Path:** A consecutive collection of Contents and Questions within the Topic Created by the User
+**Topic Statistic:** Consist of enrolled user number, accuracy of the quiz answers
+
+**Learning Path:** A consecutive collection of topic content and related quiz
 
 **Quiz:** A collection of questions
 
