@@ -10,6 +10,10 @@
 
 [Implement adding materials and questions to a topic](https://github.com/altugcagri/boun-swe-574/issues/45) is completed by Serhat Uzuncavdar. Duration 6 hour.
 
+[New End point for the activity streams](https://github.com/altugcagri/boun-swe-574/issues/48) is completed by Cihangir Ozmus. Duration 3 hours.
+
+[Add additional exception handling methods to GlobalExceptionHandler for more detailed error logs](https://github.com/altugcagri/boun-swe-574/issues/52) is completed by Cihangir Ozmus. Duration 30 minutes.
+
 
 # Summarize team effort
 
