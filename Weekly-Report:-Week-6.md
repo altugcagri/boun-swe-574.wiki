@@ -2,7 +2,7 @@
 
 [Deploy Frontend to the Cloud](https://github.com/altugcagri/boun-swe-574/issues/37) is completed by Cagri Altug. Duration 3 hour.
 
-[Deploy back-end to the Cloud](https://github.com/altugcagri/boun-swe-574/issues/36) is completed by Cagri Altug. Duration 5 hour.
+[Deploy Backend to the Cloud](https://github.com/altugcagri/boun-swe-574/issues/36) is completed by Cagri Altug. Duration 5 hour.
 
 
 
