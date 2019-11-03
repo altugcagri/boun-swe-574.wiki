@@ -17,7 +17,8 @@
 
 # Summarize team effort
 
-Team completed 6 major tasks in Week 4.
+Team completed 7 major tasks in Week 6.
+Unit tests related to Activity Streams will be added.
 
 
 
