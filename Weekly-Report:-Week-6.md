@@ -14,6 +14,7 @@
 
 [Add additional exception handling methods to GlobalExceptionHandler for more detailed error logs](https://github.com/altugcagri/boun-swe-574/issues/52) is completed by Cihangir Ozmus. Duration 30 minutes.
 
+[Search the compatibility of Elucidate-Server project to W3C Web Annotations Data Model](https://github.com/altugcagri/boun-swe-574/issues/49) has been completed by Gulsah Coskun. Duration 1 hour and 30 minutes.
 
 # Summarize team effort
 
