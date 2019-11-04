@@ -18,11 +18,12 @@
 
 # Summarize team effort
 
-Team completed 7 major tasks in Week 6.
-Unit tests related to Activity Streams will be added.
+Team completed 8 major tasks in Week 6.
 
-
+Unit tests of the backend side are added. Also some frontend tasks are completed. We clarified compatibility of elucidate-server project. We think that we are good to go with this server. Meanwhile we have started to work on activity streams and hopefully will end this week.
 
 # Determine where you are in terms of your project development
+
+After 2 weeks, we are in a good place. We completed major things. However, we are not in the place that we wanted at backend side so far. Hopefully we will cover all we want as soon as possible at backend side. On the other hand we are in a very good shape at frontend side thanks to Serhat Uzuncavdar.
 
 
