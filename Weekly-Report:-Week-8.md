@@ -4,7 +4,7 @@
 
 [Implement ActivityStream entity](https://github.com/altugcagri/boun-swe-574/issues/59) is completed by Cihangir Ozmus. Duration 5 hours.
 
-[Create a Profile Page](https://github.com/altugcagri/boun-swe-574/issues/55) is completed by Serhat Uzuncavdar. Duration 1 hour.
+[Create a Profile Page](https://github.com/altugcagri/boun-swe-574/issues/55) is completed by Serhat Uzuncavdar. Duration 3 hours.
 
 [Develop Annotation Server Backend Integration](https://github.com/altugcagri/boun-swe-574/issues/53) is completed by Gulsah Coskun. Duration 12 hours.
 
