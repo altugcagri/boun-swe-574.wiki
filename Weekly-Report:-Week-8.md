@@ -2,11 +2,13 @@
 
 [Deploy Elucide Server to cloud](https://github.com/altugcagri/boun-swe-574/issues/59) is completed by Cagri Altug. Duration 3 hours.
 
-[Implement ActivityStream entity](https://github.com/altugcagri/boun-swe-574/issues/59) is completed by Cihangir Ozmus. Duration 3 hours.
+[Implement ActivityStream entity](https://github.com/altugcagri/boun-swe-574/issues/59) is completed by Cihangir Ozmus. Duration 5 hours.
 
 [Create a Profile Page](https://github.com/altugcagri/boun-swe-574/issues/55) is completed by Serhat Uzuncavdar. Duration 1 hour.
 
-[Develop Annotation Server Backend Integration](https://github.com/altugcagri/boun-swe-574/issues/53) is completed by Gulsah Coskun. Duration 6 hours.
+[Develop Annotation Server Backend Integration](https://github.com/altugcagri/boun-swe-574/issues/53) is completed by Gulsah Coskun. Duration 12 hours.
+
+Backend related tasks are also reviewed with Cagri Altug. Duration spend 4 hours.
 
 # Summarize team effort
 
