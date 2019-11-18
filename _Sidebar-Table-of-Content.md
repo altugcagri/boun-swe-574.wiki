@@ -20,6 +20,6 @@
 * ### [Week 4](https://github.com/altugcagri/boun-swe-574/wiki/Weekly-Report:-Week-4)
 * ### [Week 5](https://github.com/altugcagri/boun-swe-574/wiki/Weekly-Report:-Week-5)
 * ### [Week 6](https://github.com/altugcagri/boun-swe-574/wiki/Weekly-Report:-Week-6)
-* ### [Week 7](https://github.com/altugcagri/boun-swe-574/wiki/Weekly-Report:-Week-7) - ?
+* ### [Week 7](https://github.com/altugcagri/boun-swe-574/wiki/Weekly-Report:-Week-7)
 * ### [Week 8](https://github.com/altugcagri/boun-swe-574/wiki/Weekly-Report:-Week-8)
 
