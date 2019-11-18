@@ -8,7 +8,7 @@
 
 [Develop Annotation Server Backend Integration](https://github.com/altugcagri/boun-swe-574/issues/53) is completed by Gulsah Coskun. Duration 12 hours.
 
-Backend related tasks are also reviewed with Cagri Altug. Duration spend 4 hours.
+Backend related tasks are also reviewed with Cagri Altug. Duration 4 hours.
 
 # Summarize team effort
 
