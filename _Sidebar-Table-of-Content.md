@@ -4,9 +4,9 @@
 
 ## Research
 * ### [Activity Streams 2.0](https://github.com/altugcagri/boun-swe-574/wiki/Research:-Activity-Streams-2.0)
-* ### [W3C Web Annotation Data Model](https://github.com/altugcagri/boun-swe-574/wiki/Research:-W3C-Web-Annotation-Data-Model-Research)
+* ### [W3C Web Annotation Data Model](https://github.com/altugcagri/boun-swe-574/wiki/Research:-W3C-Web-Annotation-Data-Model)
 * ### [Wikidata and WikiAPI](https://github.com/altugcagri/boun-swe-574/wiki/Research:-Wikidata-and-WikiAPI)
-* ### [Results of Open Source Web Annotation Projects Research](https://github.com/altugcagri/boun-swe-574/wiki/Results-of-Open-Source-Web-Annotation-Projects-Research)
+* ### [Results of Open Source Web Annotation Projects Research](https://github.com/altugcagri/boun-swe-574/wiki/Research:-Results-of-Open-Source-Web-Annotation-Projects-Research)
 ## Glossary & Requirements
 * ## [Glossary & Requirements](https://github.com/altugcagri/boun-swe-574/wiki/Glossary-&-Requirements)
 ## Diagrams
